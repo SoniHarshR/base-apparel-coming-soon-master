@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Base Apparel coming soon page</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <header>
+        <img class="logo-img" src="./images/logo.svg" alt="" />
+      </header>
+      <section class="hero-img">
+        <img src="./images/hero-desktop.jpg" alt="" />
+      </section>
+      <main class="coming-soon-container">
+        <section class="details">
+          <div class="main-heading">
+            <h1 id="sub-heading-1">WE ' RE</h1>
+            <h1 class="sub-heading-2">COMING</h1>
+            <h1 class="sub-heading-2">SOON</h1>
+          </div>
+          <p class="description">
+            Hello fellow shoppers! We're currently building our new fashion
+            store. Add your email below to stay up-to-date with announcements
+            and our lauch deals
+          </p>
+          <div class="registration-section">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email Address"
+              (input)="onInput($event)"
+            />
+            <img class="error-icon" src="./images/icon-error.svg" alt="" />
+            <button id="submit_form">
+              <img src="./images/icon-arrow.svg" alt="" />
+            </button>
+            <p class="required_field">Mandatory fields</p>
+            <p class="invalid_email">Please provide a valid email address</p>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
